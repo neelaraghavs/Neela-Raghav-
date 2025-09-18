@@ -1,0 +1,5 @@
+{
+  "name": "StudyMate AI",
+  "description": "An AI assistant that answers student queries from academic PDFs. It uses only the provided text as its knowledge source, ensuring grounded and accurate answers.",
+  "requestFramePermissions": []
+}
